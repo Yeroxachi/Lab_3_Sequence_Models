@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+accelerate
+sentencepiece
+protobuf
+scikit-learn
+huggingface_hub
+numpy
+pandas
+matplotlib
+jupyter
